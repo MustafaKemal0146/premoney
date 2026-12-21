@@ -4,6 +4,10 @@ Notable changes, newest first. The format follows [Keep a Changelog](https://kee
 
 ## Unreleased
 
+### Added
+
+- `ownership` in the result, and one line in the Markdown report: when `company.roundSizeUsd` is given, the share of the company the round costs at the low, median and high pre-money, using round / (pre-money + round).
+
 ## 0.1.1 (2026-12-21)
 
 Input validation and clearer messages. Thanks to [@MustafaKemal0146](https://github.com/MustafaKemal0146) for #6, #7 and #8, the first outside contributions.
