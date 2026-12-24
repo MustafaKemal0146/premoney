@@ -66,7 +66,7 @@ export function valuate(input: ValuationInput): ValuationResult {
   const methods: MethodResult[] = [];
   if (input.berkus) methods.push(berkus(input.berkus, input.anchors ?? {}));
   if (input.scorecard) methods.push(scorecard(input.scorecard, anchor));
-  if (input.riskFactor) methods.push(riskFactorSummation(input.riskFactor, anchor));
+  if (input.riskFactor) methods.push(riskFactorSummation(input.riskFactor, anchor, input.anchors ?? {}));
   if (input.vc) methods.push(vcMethod(input.vc, company.sector));
   if (methods.length === 0) notes.push("No method inputs given. Provide at least one of berkus, scorecard, riskFactor, vc.");
 

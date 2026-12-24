@@ -4,6 +4,10 @@ Notable changes, newest first. The format follows [Keep a Changelog](https://kee
 
 ## Unreleased
 
+### Added
+
+- `anchors.riskFactorScale` shrinks the Risk Factor Summation step for markets with smaller rounds, and a note says when the ratings move half the anchor or more. The default is unchanged.
+
 ### Fixed
 
 - `premoney compute` with a file that does not exist, or with input that is `null`, a number or an array, now prints one line and exits with code 2 instead of a Node stack trace.
